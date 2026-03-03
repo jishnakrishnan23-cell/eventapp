@@ -1,0 +1,149 @@
+.reviews-section {
+  padding: 60px 20px;
+  background-color: #f9f9f9;
+}
+
+.reviews-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.reviews-container h2 {
+  text-align: center;
+  color: #333;
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+}
+
+.reviews-grid-layout {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 40px;
+}
+
+.add-review-card {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.add-review-card h3 {
+  color: #4a148c;
+  margin-bottom: 25px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #555;
+}
+
+.form-group input, 
+.form-group textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-family: inherit;
+}
+
+.rating-input {
+  display: flex;
+  gap: 5px;
+}
+
+.star-input {
+  font-size: 2rem;
+  cursor: pointer;
+  color: #ccc;
+  transition: 0.2s;
+}
+
+.star-input:hover {
+  transform: scale(1.1);
+}
+
+.star-input.filled {
+  color: #ff9800;
+}
+
+.submit-review-btn {
+  width: 100%;
+  padding: 15px;
+  background-color: #4a148c;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.submit-review-btn:hover {
+  background-color: #7b1fa2;
+}
+
+.reviews-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.review-card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  border-left: 5px solid #ffcc00;
+}
+
+.review-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 15px;
+}
+
+.review-user strong {
+  display: block;
+  font-size: 1.1rem;
+  color: #333;
+}
+
+.stars {
+  display: flex;
+  gap: 2px;
+  margin-top: 5px;
+}
+
+.star {
+  color: #ccc;
+}
+
+.star.filled {
+  color: #ff9800;
+}
+
+.review-date {
+  font-size: 0.85rem;
+  color: #999;
+}
+
+.review-comment {
+  font-style: italic;
+  color: #666;
+  line-height: 1.5;
+}
+
+@media (max-width: 992px) {
+  .reviews-grid-layout {
+    grid-template-columns: 1fr;
+  }
+}
